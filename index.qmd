@@ -1,0 +1,17 @@
+---
+title: "Deeper, not safer: thermal tolerance decreases with depth in <em>Orbicella franksi</em>"
+format: html
+editor: visual
+---
+
+## Abstract
+
+Increasing ocean temperatures and the intensification of marine heatwaves continue to drive widespread bleaching and mortality across Caribbean coral reefs. Mesophotic coral ecosystems (MCEs), found at depths of 30-150m, have been proposed as potential thermal refugia due to their cooler more stable conditions, which has led to the deep reef refugia hypothesis (DRRH). However, support for the DRRH remains inconsistent across regions and species. In some cases, MCEs appear buffered from thermal stress, while others, including research on <em>Orbicella</em> spp., indicate that corals may be acclimated to local depth-specific conditions, making them just as susceptible to temperature anomalies. This study investigated resilience and recovery in <em>Orbicella franksi</em> from a shallow fringing reef (Flat Cay; 15m) and a mesophotic reef (Hind Bank; 40m) in St. Thomas, USVI, under experimentally simulated thermal stress. We hypothesized that mesophotic <em>O.franksi</em> would exhibit greater bleaching susceptibility than their shallow reef counterparts due to acclimatization to cooler, lower light environments. Ramets from five genets per depth were exposed to three temperature treatments representing ambient conditions, moderate warming, and severe heat stress. Throughout the experiment, corals were assessed via daily visual health checks, quantitative image-based bleaching analysis, and photosynthetic efficiency. Symbiont density and chlorophyll content were measured across bleaching stages, while symbiont community composition was analyzed only pre-bleaching and post-recovery to detect shifts from Cladocopium to heat-tolerant Durusdinium. Physiological samples are being processed, but preliminary results show that mesophotic colonies bleached faster than Flat Cay colonies, supporting our hypothesis that deeper corals are adapted to their local thermal environment and are therefore more sensitive to elevated temperatures. Findings from this study will improve our understanding of depth-specific responses to thermal stress in <em>O. franksi</em>, helping assess the capacity of MCEs to function as climate refugia in the U.S. Virgin Islands.
+
+------------------------------------------------------------------------
+
+::: center
+![](Pic1.jpeg)
+
+This website highlights my Master's thesis research on how thermal stress affects shallow versus mesophotic *Orbicella franksi* to evaluate the potential of deeper reefs serving as climate refugia.
+:::

@@ -1,0 +1,228 @@
+---
+title: "Results"
+format:
+  html:
+    toc: true
+    toc-location: left
+---
+
+```{r, echo=FALSE, message=FALSE, warning=FALSE}
+library(tidyverse)
+library(ggtext)   # <-- this is new
+
+# Color palette
+temp_cols <- c(
+  "28" = "#1F3A93",
+  "30" = "#F5A623",
+  "31" = "#8B0000"
+)
+
+# Create balanced fake dataset
+days <- rep(seq(0, 14, 2), times = 6)   # 8 days × 6 groups = 48
+temperature <- rep(c("28","30","31"), each = 16)  # 16 rows per temperature
+depth <- rep(rep(c("Shallow","Mesophotic"), each = 8), times = 3)
+
+fake_data <- tibble(
+  day = days,
+  temperature = temperature,
+  depth = depth,
+  
+  # Fake responses
+  FvFm = case_when(
+    temperature=="28" ~ 0.78 - 0.01*day + rnorm(48, 0, 0.015),
+    temperature=="30" ~ 0.75 - 0.02*day + rnorm(48, 0, 0.02),
+    temperature=="31" ~ 0.70 - 0.035*day + rnorm(48, 0, 0.025)
+  ),
+  
+  brightness = case_when(
+    temperature=="28" ~ 80 + 2*day + rnorm(48,0,5),
+    temperature=="30" ~ 100 + 4*day + rnorm(48,0,5),
+    temperature=="31" ~ 120 + 8*day + rnorm(48,0,7)
+  ),
+  
+  symbiont = case_when(
+    temperature=="28" ~ rnorm(48, 3.5, 0.4),
+    temperature=="30" ~ rnorm(48, 2.5, 0.4),
+    temperature=="31" ~ rnorm(48, 1.2, 0.3)
+  ),
+  
+  chlorophyll = case_when(
+    temperature=="28" ~ rnorm(48, 40, 8),
+    temperature=="30" ~ rnorm(48, 30, 7),
+    temperature=="31" ~ rnorm(48, 15, 6)
+  )
+)
+```
+
+## Photosynthetic Efficiency
+
+**Results for Figure 1:**
+
+```{r echo=FALSE, message=FALSE, warning=FALSE}
+
+library(tidyverse)
+library(ggtext)   # REQUIRED for HTML titles
+
+set.seed(123)
+
+fake_data_of <- expand.grid(
+  day = seq(0, 14, 2),
+  depth = c("Shallow", "Mesophotic"),
+  temperature = c("28", "30", "31")
+)
+
+fake_data_of <- fake_data_of %>%
+  mutate(
+    fvfm = case_when(
+      depth == "Shallow" & temperature == "28" ~ 0.78 - 0.010 * day + rnorm(n(), 0, 0.015),
+      depth == "Shallow" & temperature == "30" ~ 0.76 - 0.018 * day + rnorm(n(), 0, 0.015),
+      depth == "Shallow" & temperature == "31" ~ 0.74 - 0.030 * day + rnorm(n(), 0, 0.015),
+      depth == "Mesophotic" & temperature == "28" ~ 0.80 - 0.012 * day + rnorm(n(), 0, 0.015),
+      depth == "Mesophotic" & temperature == "30" ~ 0.78 - 0.020 * day + rnorm(n(), 0, 0.015),
+      depth == "Mesophotic" & temperature == "31" ~ 0.75 - 0.033 * day + rnorm(n(), 0, 0.015)
+    )
+  )
+
+ggplot(fake_data_of, aes(x = day, y = fvfm, color = temperature)) +
+  geom_point(alpha = 0.7, size = 2) +
+  geom_smooth(method = "lm", se = TRUE, linewidth = 1.3, alpha = 0.25) +
+  facet_wrap(~ depth) +   # MATCHES your other plots visually
+  scale_color_manual(
+    values = c("28" = "#1F3A93", "30" = "#F5A623", "31" = "#8B0000"),
+    name = "Temperature (°C)"
+  ) +
+  labs(
+    title = "<b>Photosynthetic Efficiency Over Time in <i>Orbicella franksi</i></b>",
+    x = "Days",
+    y = "Fv/Fm"
+  ) +
+  theme_bw(base_size = 14) +
+  theme(
+    strip.background = element_rect(fill = "grey85"),
+    strip.text      = element_text(size = 12, face = "bold"),
+    plot.title      = ggtext::element_markdown(size = 16, hjust = 0.5),
+    legend.position = "top"
+  )
+
+```
+
+###### **Figure 1 caption:**
+
+## Brightness
+
+**Results for Figure 2:**
+
+```{r, echo=FALSE, warning=FALSE, message=FALSE}
+
+# Keep facet order consistent
+fake_data$depth <- factor(fake_data$depth, levels = c("Shallow", "Mesophotic"))
+
+ggplot(fake_data, aes(day, brightness, color = temperature)) +
+  geom_point(alpha = 0.7) +
+  geom_smooth(method = "lm", se = TRUE, linewidth = 1) +
+  facet_wrap(~ depth) +
+  scale_color_manual(values = temp_cols, name = "Temperature (°C)") +
+  labs(
+    title = "<b>Brightness Over Time in <i>Orbicella franksi</i></b>",
+    x = "Days",
+    y = "Brightness (a.u.)"
+  ) +
+  theme_bw(base_size = 14) +
+  theme(
+    strip.background = element_rect(fill = "grey85"),
+    strip.text      = element_text(face = "bold"),
+    # THIS is the key line: interpret title as HTML/markdown
+    plot.title      = ggtext::element_markdown(face = "plain",
+                                               hjust = 0.5,
+                                               size = 16)
+  )
+
+```
+
+###### **Figure 2 caption:**
+
+## Symbiont Density
+
+**Results for Figure 3:**
+
+```{r, echo=FALSE, message=FALSE, warning=FALSE}
+
+library(ggtext)
+
+set.seed(123)
+
+fake_symbiont <- tibble(
+  day   = rep(c(7, 14), each = 60),
+  depth = rep(rep(c("Shallow", "Mesophotic"), each = 30), times = 2),
+  temperature = rep(rep(c("28","30","31"), each = 10), times = 4),
+  
+  symbiont = c(
+    rnorm(10, 3.0, 0.25), rnorm(10, 2.5, 0.25), rnorm(10, 2.0, 0.25),
+    rnorm(10, 3.2, 0.25), rnorm(10, 2.3, 0.25), rnorm(10, 1.7, 0.25),
+    rnorm(10, 2.8, 0.25), rnorm(10, 2.2, 0.25), rnorm(10, 1.5, 0.25),
+    rnorm(10, 2.5, 0.25), rnorm(10, 1.8, 0.25), rnorm(10, 1.2, 0.25)
+  )
+)
+
+ggplot(fake_symbiont, aes(x = factor(day), y = symbiont, fill = temperature)) +
+  geom_boxplot(alpha = 0.9, outlier.alpha = 0.3) +
+  scale_fill_manual(values = temp_cols, name = "Temperature (°C)") +
+  facet_grid(depth ~ .) +
+  labs(
+    x = "Days",
+    y = expression("Symbiotic algal density (×10"^6*" cells cm"^-2*")"),
+    title = "<b>Symbiont Density Over Time in <i>Orbicella franksi</i></b>"
+  ) +
+  theme_bw(base_size = 14) +
+  theme(
+    strip.background = element_rect(fill = "grey85"),
+    strip.text = element_text(face = "bold", size = 12),
+    plot.title = ggtext::element_markdown(face = "plain", size = 16, hjust = 0.5)
+  )
+```
+
+###### **Figure 3 caption:**
+
+## Chlorophyll Content
+
+**Results for Figure 4:**
+
+```{r, echo=FALSE, message=FALSE, warning=FALSE}
+
+library(ggtext)
+
+set.seed(321)
+
+fake_chl <- tibble(
+  day   = rep(c(7, 14), each = 60),
+  depth = rep(rep(c("Shallow", "Mesophotic"), each = 30), times = 2),
+  temperature = rep(rep(c("28","30","31"), each = 10), times = 4),
+
+  chlorophyll = c(
+    rnorm(10, 35, 5), rnorm(10, 28, 5), rnorm(10, 20, 5),
+    rnorm(10, 30, 5), rnorm(10, 22, 5), rnorm(10, 16, 5),
+    rnorm(10, 32, 5), rnorm(10, 24, 5), rnorm(10, 12, 5),
+    rnorm(10, 28, 5), rnorm(10, 18, 5), rnorm(10, 10, 5)
+  )
+)
+
+ggplot(fake_chl, aes(x = factor(day), y = chlorophyll, fill = temperature)) +
+  geom_boxplot(alpha = 0.9, outlier.alpha = 0.3) +
+  scale_fill_manual(values = temp_cols, name = "Temperature (°C)") +
+  facet_grid(depth ~ .) +
+  labs(
+    x = "Days",
+    y = expression("Total chlorophyll (μg cm"^-2*")"),
+    title = "<b>Chlorophyll Content Over Time in <i>Orbicella franksi</i></b>"
+  ) +
+  theme_bw(base_size = 14) +
+  theme(
+    strip.background = element_rect(fill = "grey85"),
+    strip.text = element_text(face = "bold", size = 12),
+    plot.title = ggtext::element_markdown(size = 16, hjust = 0.5)
+  )
+```
+
+###### **Figure 4 caption:**
+
+**\*\*All of this data is made up, but wanted to put examples of what I hope to have once I have my data**

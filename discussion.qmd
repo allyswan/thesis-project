@@ -1,0 +1,6 @@
+---
+title: "Discussion"
+format: html
+---
+
+**\*Fill this in when I have a discussion/start writing my thesis**

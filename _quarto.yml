@@ -1,0 +1,25 @@
+project:
+  type: website
+
+website:
+  title: "Ally Swan Thesis"
+  navbar:
+    background: "#0496C7"
+    left:
+      - text: "ABSTRACT"
+        file: index.qmd
+      - text: "INTRODUCTION"
+        file: introduction.qmd
+      - text: "METHODS"
+        file: methods.qmd
+      - text: "RESULTS"
+        file: results.qmd
+      - text: "DISCUSSION"
+        file: discussion.qmd
+  page-footer:
+    left: "© 2025 Ally Swan"
+    right: "University of the Virgin Islands"
+
+format:
+  html:
+    theme: sandstone

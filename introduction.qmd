@@ -1,0 +1,370 @@
+---
+title: "Introduction"
+format:
+  html:
+    toc: true
+    toc-location: left
+editor: 
+  markdown: 
+    wrap: 72
+---
+
+Over the past 200 million years, coral reefs have had a crucial role in
+shaping the ecosystems that have dominated tropical oceans
+(Hoegh-Guldberg, 1999). They support up to 25% of marine life, protect
+coastlines, and serve as a vital source of income by supporting tourism
+and fishing industries (Moberg & Folke, 1999). However, rising ocean
+temperatures driven by climate change pose an existential threat to
+these ecosystems (Brown et al., 2023; Hughes et al., 2017). Elevated
+seawater temperatures severely affect marine life, particularly corals
+(Tavakoli-Kolour et al., 2024). This process disrupts the symbiotic
+relationship between corals and their zooxanthellae, leading to a
+significant decline in coral health and resilience (Hoegh-Guldberg,
+1999). As the frequency and magnitude of ocean temperature fluctuations
+continue to increase, prolonged stress and widespread bleaching events
+are becoming more common (van Hooidonk et al., 2013). As a result,
+shallow water coral reefs are undergoing coral mortality and
+unprecedented degradation, with some researchers predicting that reef
+accretion may cease altogether within the twenty-first century
+(Hoegh-Guldberg et al., 2007). In contrast, mesophotic coral ecosystems
+(MCEs), found at depths between 30-150m, experience lower light
+intensity, lower wave disturbance, and variable temperature regimes
+(Tavakoli-Kolour et al., 2023). These environmental conditions,
+particularly their placement at or below the thermocline during the
+annual thermal maximum, have led to the proposition that MCEs could
+serve as refugia, offering cooler temperatures that buffer corals from
+heat stress and acting as potential reproductive sources for shallow
+reef recovery (Bak et al., 2005; Leichter et al., 2006; Lesser et al.,
+2009). However, the deep reef refugia hypothesis (DRRH) remains
+contested. For example, Smith et al., (2016) found that Orbicella spp.
+on mesophotic reefs in the USVI exhibited bleaching thresholds that
+decline with depth, making them just as vulnerable to heat stress as
+their shallow reef counterparts. In contrast, a more recent study by
+Gould et al. (2021) revealed that four coral species, including
+Orbicella franksi, from upper-mesophotic habitats in Bermuda exhibited
+similar thermal sensitives to their shallow-water counterparts, rather
+than lower bleaching thresholds. This finding reinforces the idea that
+MCEs could act as a thermal refuge. Together these contrasting results
+highlight a key knowledge gap: the ability of MCEs to serve as refuge
+may vary by region, species, or thermal history.
+
+##Coral reefs in the U.S. Virgin Islands The U.S. Virgin Islands (USVI),
+located in the northeast Caribbean, consists of three major islands -
+St. Croix (207 km²), St. Thomas (83 km²), St. John (52km²), as well as
+numerous smaller islands (Rogers et al., 2008). This territory comprises
+of fringing, bank-barrier, patch, spur, and groove reefs, algal ridges,
+and a submarine canyon (Ogden, 1980). Corals in the USVI inhabit depths
+ranging from the shoreline to 50m, forming essential benthic communities
+that support marine biodiversity (Rogers et al., 2008). Among these,
+MCEs extend into deeper waters, with coral banks dominated by the
+scleractinian genus Orbicella to steep slopes and walls lined with
+Agaricia species (Smith et al., 2019a). Notably, the three Orbicella
+spp.: O. annularis, O. faveolata, and O. franksi, are dominant
+reef-building corals in both shallow reefs and MCEs and are listed as
+threatened in the Endangered Species Act (Brainard et al., 2011).
+Despite their depth and relatively cooler temperatures, MCEs may still
+be susceptible to thermal stress under certain conditions. This thermal
+sensitivity was evident during significant bleaching events in 2005,
+2010, and 2012, with the 2005 event alone resulting in a loss of 25% of
+its Orbicella spp. in the upper MCE at the Grammanik Tiger site near St.
+Thomas (Smith et al., 2016). Overall, benthic communities face multiple
+threats, such as bleaching, disease, sedimentation, hurricanes,
+overfishing, and climate change, leading to significant declines over
+the past 30 years (Rivard, 2023). In the 1980s, coral cover exceeded 40%
+on some reefs in the USVI, with even higher coverage in certain shallow
+elkhorn coral zones (Gladfelter et al., 1977; Gladfelter, 1982). By the
+1990s, many long-term monitoring sites recorded coral cover at
+approximately 25% or lower, with reefs either continuing to decline or
+showing signs of stabilization until the major bleaching/disease event
+in 2005 (Rogers et al., 2008). This event resulted in the loss of nearly
+half of the USVI’s corals, reducing coral cover to less than 12% (Rogers
+et al., 2008). Subsequent mass bleaching events occurred in 2010, 2019,
+2023, and 2024, further exacerbating coral loss (NOAA Coral Reef
+Conservation Program, 2020; NOAA Coral Reef Watch, 2025; Probasco,
+2024). Additionally, Hurricanes Irma and Maria in 2017 and the emergence
+of stony coral tissue loss disease (SCTLD) in 2019 contributed to the
+continued decline in coral cover (NOAA Coral Reef Conservation Program,
+2020).
+
+## Coral bleaching
+
+Coral bleaching, a phenomenon where corals lose their characteristic
+color due to the loss of symbiotic algae (genus Symbiodinium), is a
+response that can be triggered by a variety of local stressors
+(McWilliams et al., 2005). This process causes the affected coral to
+pale or whiten, exposing its underlying calcium carbonate skeleton
+(Douglas, 2003). The symbionts supply photosynthetic products to their
+coral hosts in return for nutrients, making up to 90% of the host’s
+energy requirements (Davy et al., 2012; Muscatine & Porter, 1977). When
+this symbiosis is broken down due to bleaching, the coral is left
+without a major energy source, potentially leading to starvation if the
+algae is not restored (Jones, 2008). If environmental conditions improve
+and the coral is able to reestablish functional symbiosis with
+zooxanthellae, the coral may gradually recover. However, if the
+symbiotic algae do not return, the coral may not recover, resulting in
+tissue death and the eventual growth of a dark, thin layer of
+filamentous algae covering the coral skeleton (Douglas, 2003; Jones,
+2008).
+
+Bleaching is triggered by external physical conditions such as heat,
+cold, and light or by biogeochemical conditions like hypoxia, nitrogen
+enrichment, and bacterial infection (Helgoe et al., 2024). When these
+factors exceed normal levels, they can cause internal changes within
+coral cells that lead to bleaching. Globally, elevated heat is the
+primary trigger for bleaching events (Hoegh-Guldberg, 1999; Hughes et
+al., 2018). However, natural bleaching often results from the combined
+impact of multiple stressors (Ban et al., 2014). For example, severe
+bleaching events are more likely during periods of elevated ocean
+temperature on days coupled with clear water and minimal cloud cover,
+increasing light and heat stress (Baker et al., 2008; Mumby et al.,
+2001). Symbionts are ultimately lost during the coral bleaching process
+by several possible mechanisms, referred to as cellular endpoints. Under
+heat or light stress in experimental settings, these include apoptosis,
+necrosis, exocytosis, in situ degradation of symbionts (such as symbiont
+cell death or host lysosomal digestion of symbiont via symbiolysosomal
+digestion or symbiophagy), and detachment of host cells (Helgoe et al.,
+2024).
+
+The oxidative stress hypothesis offers further insight into why these
+processes occur, proposing that environmental stressors like high
+temperatures or intense sunlight, cause an increase in the production of
+reactive oxygen species (ROS) and reactive nitrogen stress (RNS) within
+coral cells (Downs et al., 2002; Lesser, 1996; Weis, 2008). ROS/RNS are
+reactive molecules generated through various cellular processes, like
+photosynthesis (Lesser, 2006). While cells have antioxidant capacities
+to combat these molecules, stressful conditions can lead to their
+accumulation (Lesser, 2011). This ROS/RNS buildup damages the host’s
+physiological response systems, leading to stress or immune responses
+that result in symbiont loss (Downs et al., 2002; Lesser, 1996; Weis,
+2008). Ultimately, coral bleaching may be viewed as a breakdown in
+metabolic compatibility between the hosts and symbionts (Suggett &
+Smith, 2020). This hypothesis has helped researchers understand why
+certain environmental conditions, particularly thermal stress, are
+detrimental to corals and why some species are more resistant to
+bleaching than others.
+
+## Deep Reef Refugia Hyptothesis
+
+Corals with high thermal sensitivity exhibit significant physiological
+responses even to a slight increase in temperature, while those with low
+thermal sensitivity require larger temperature changes to cause similar
+effects (Gould et al., 2021). Although corals inhabit a wide range of
+thermal environments with considerable temperature gradients across
+depths, latitudes, and seasons, their thermal tolerance and bleaching
+thresholds are generally restricted to just 1–2°C above the highest
+local monthly mean temperature during summer (Tavakoli-Kolour et al.,
+2024). This narrow tolerance leaves them exceptionally vulnerable to
+rising ocean temperatures and increasing frequency of marine heatwaves
+(Hughes et al., 2018).
+
+In light of these vulnerabilities, there is ongoing debate about whether
+MCEs can effectively serve as refugia in a warming planet. On one hand,
+MCEs in some regions may be buffered from some natural and anthropogenic
+stressors compared to shallower reefs (Gould et al., 2021). Unlike their
+shallow reef counterparts, which are more vulnerable to thermal
+anomalies, bleaching, disease, pollution, and storms due to their
+proximity to the surface and coastline, MCEs experience cooler and more
+stable temperatures (Gould et al., 2021). This is mainly because
+temperature tends to decrease with depth, and is usually influenced by
+oceanographic factors such as stratification, internal wave activity,
+and the position of the upper mixed layer. (Gould et al., 2021;
+Bongaerts & Smith, 2019). These characteristics have led to the
+formation of the deep reef refugia hypothesis (DRRH), which suggests
+that deeper reef areas are (1) protected or buffered from disturbances
+that affect shallow reef areas and (2) provide a viable reproductive
+source for shallow reef areas following disturbance (Bongaerts et al.,
+2010). Empirical support comes from regions such as the Great Barrier
+Reef (Frade et al., 2018), Moorea (Pérez-Rosales et al., 2021), Panamá
+(Smith et al., 2014), Bermuda (Gould et al., 2021) and locations in the
+Pacific including Japan, Moorea and Panama (Wyatt et al., 2020), where
+deeper coral communities, particularly in the shallow to upper
+mesophotic zone, exhibit a reduced incidence of bleaching across depths.
+Additionally, because coral reef communities vary with environmental
+gradients across depths, MCEs share some biodiversity with shallower
+communities, which enhances their potential ecological role (Bongaerts &
+Smith, 2019). This species overlap supports the idea that protected
+deeper reef communities may sustain populations, preserve species
+diversity, and possibly the broader coral reef community (Bongaerts &
+Smith, 2019). Collectively, these factors suggest that depth refuges can
+mitigate the impacts of storms and thermal anomalies, indicating that
+they may have played a critical role in coral reef persistence across
+time and space (Bongaerts & Smith, 2019).
+
+On the other hand, despite their potential as refugia, evidence has
+shown they are not entirely immune to environmental stress. While there
+is a common view that their remoteness and depth limit disturbances,
+these ecosystems are still impacted by environmental changes, which are
+likely significant to their ecology (Smith et al., 2019b). For example,
+following Hurricane Matthew in 2016, coral bleaching and physical damage
+from sediments were observed in both shallow and mesophotic reefs in the
+Bahamas (Rocha et al., 2018). Similarly, Smith et al. (2016) documented
+multiple instances of bleaching and disease in the U.S. Virgin Islands
+on MCEs related to high-temperature thermal stress. The study found that
+in Orbicella spp.,the bleaching threshold declines with depth, likely
+due to acclimation to cooler conditions. This suggests that deeper reefs
+may not always serve as refugia, as their acclimatization to cooler
+temperatures makes them vulnerable to even modest thermal anomalies and
+potentially reduces their capacity to serve as coral refuge under future
+climate scenarios (Smith et al., 2016; Gould et al., 2021).
+
+Given, the conflicting findings across studies, it remains unclear under
+what conditions MCEs can act as refugia. These complexities highlight
+the need to assess MCEs within their broader ecological and
+environmental context (Bongaerts & Smith, 2019). This study will aim to
+address these unknowns by determining if bleaching susceptibility
+differs between shallow and mesophotic coral communities in the USVI,
+aiming to clarify whether or not MCEs can function as climate refugia in
+this region.
+
+## Coral acclimatization and symbiont dynamics
+
+Extreme reef environments naturally expose resident coral populations to
+conditions that often surpass those anticipated with future climate
+change (Jung et al., 2021). A recent study on extreme reef systems
+suggests that frequent exposure to environmental extremes, such as
+increased temperature fluctuations, may enhance coral resistance to heat
+and decrease bleaching risks. However, significant knowledge gaps
+persist particularly regarding how such conditions promote not only
+bleaching resistance, but enhanced recovery following heat stress events
+(Jung et al., 2021). Moreover, coral populations in highly variable
+thermal environments may act as reservoirs of thermally tolerant
+alleles, potentially aiding the recovery and resilience of thermally
+sensitive reefs (Tavakoli-Kolour et al., 2024). However, during
+bleaching events, reduced photosynthesis limits autotrophic inputs,
+compromising tissue growth, regeneration, and calcification (Baker et
+al., 2008). While bleached corals often survive warm water stress, they
+typically experience declines or complete cessation in tissue and
+skeletal growth (Baker et al., 2008). Nonetheless, corals can recover
+from the loss of symbionts, provided the events are of relatively short
+duration or moderate intensity (Gates & Edmunds, 1999).
+
+Different combinations of coral hosts and their symbiotic algae
+(holobiont) may offer ecological advantages across various ecological
+niches. These symbiotic relationships are crucial to coral survival,
+influencing not only their ability to withstand temperature fluctuations
+but also their capacity to recover following bleaching events (Baker,
+2004). Increasing evidence indicates that symbiont type can influence
+coral growth rate (Little et al., 2004) and their capacity to withstand
+intense light stress (Baker, 2001). Members of the family
+Symbiodiniaceae, previously grouped under the single genus Symbiodinium,
+but now recognized as multiple genera, including Cladocopium (formerly
+Clade C) and Durusdinium (formerly Clade D), play key roles in these
+associations (LaJeunesse et al., 2018).
+
+Studies from the Pacific show that some adult corals can gain thermal
+tolerance through shifts in the dominant symbiont type within their
+tissues from Cladocopium to the more heat-resistant Durusdinium,
+increasing thermal tolerance by around 1-1.5°C (Berkelmans & van Oppen,
+2006; LaJeunesse et al., 2018). However, Kemp et al. (2023) caution that
+the ecological and physiological dynamics of these mutualisms vary
+across regions. They suggest that findings from long-established
+corals-Durusdinium associations in the Pacific may not directly apply to
+regions like the Caribbean, where such associations are more recent or
+less coevolved. Complementing this, Pettay et al., (2015) document the
+introduction and spread of Durusdininum trenchii into the Greater
+Caribbean from the Indo-Pacific, highlighting it as an opportunistic
+symbiont that may increase coral heat tolerance in the short term, but
+potentially reduce host calcification and compromise long-term reef
+stability.
+
+These symbiont shifts are generally thought to reflect a rearrangement
+of existing symbionts rather than exogenous uptake from the environment,
+a process known as the adaptive bleaching hypothesis (Sampoyo et al.,
+2008; Berkelmans & van Oppen, 2006). While this thermal acclimatization
+is ecologically significant and may buffer corals against short-term
+heat stress, it is unlikely to keep pace with projected ocean warming.
+Recent work shows coral assemblages may increase their thermal tolerance
+over time at a rate of 0.1°C per decade, a rate that lags behind current
+climate projections (Lach et al., 2023). Overall, coral recovery from
+stressors, including bleaching, depends on several factors, and while
+coral tissue regeneration and recovery are well-documented for shallow
+water reefs, the effects of increased depth on tissue recovery have only
+recently been explored (Townsend et al., 2023). Mesophotic coral
+response and recovery under stress remain understudied, particularly
+regarding the resilience of mesophotic corals (Smith et al., 2019b).
+Understanding symbiont dynamics is therefore critical, as they may
+ultimately determine whether MCEs can serve as effective refugia. This
+evidence underscores the need to investigate symbiont dynamics and
+community composition across coral ecosystems to understand resilience
+mechanisms better and improve conservation strategies.
+
+## <em>Orbicella franksi</em> biology
+
+The most prevalent reef communities in the United States Virgin Islands
+(USVI) are banks dominated by star coral (Orbicella franksi), primarily
+located in a relatively large region (187 km2) south and southwest of
+St. Thomas at depths ranging from 30–43 m (Smith et al., 2019a). This
+colonial stony coral that plays a key role in habitat formation on these
+mesophotic reefs and is currently listed as near threatened on the IUCN
+Red list (Rodríguez-Martínez et al., 2022; Groves et al., 2018). Below
+30 meters, these colonies exhibit slow and consistent skeletal linear
+growth rates of approximately 0.2 cm yr⁻¹, regardless of mesophotic
+habitat, compared to \~1.0 cm yr⁻¹ observed in shallow-water habitats
+(Groves et al., 2018). At these depths, O. franksi colonies may be
+growing near their lowest growth potential, constrained by light
+availability, calcification capacity, and metabolic demand (Groves et
+al., 2018). Despite environmental stress or disturbance potentially
+increasing mortality in mesophotic individuals, these factors may not
+affect growth in an ecologically significant or even detectable way
+(Groves et al., 2018).
+
+As part of the Orbicella annularis species complex (O. annularis, O.
+faveolata, and O. franksi), O. franksi shares many traits common to
+large faviid corals with characteristics often linked to environmental
+tolerance, such as massive morphologies, thick tissues, large colony
+sizes, and low calcification rates (Smith et al., 2013). These species
+also tend to host Durusdinium in higher abundance following thermal
+stress (Thornhill et al., 2006). Despite these traits, the O. annularis
+spp. complex tends to have a high to moderate initial response of
+bleaching prevalence, followed by delayed recovery of normal coloration,
+high disease prevalence, substantial recent mortality, and a large
+decline in coral cover, though sometimes accompanied by stable or
+increasing colony abundance (Smith et al., 2013). Although certain
+traits suggested these corals might be more tolerant to thermal stress,
+their susceptibility to disease ultimately led to greater mortality and
+outweighed these advantages following the 2005 bleaching event in the
+USVI (Smith et al., 2013). Large faviids may therefore be prone to
+long-term population declines because they fare poorly over the whole
+stress response, when bleaching, disease, and mortality are considered
+(Smith et al., 2013). Furthermore, their slow growth rates, low
+fecundity, and greater susceptibility at smaller sizes limit their
+capacity to recover (Edmunds and Elahi, 2007). Nevertheless, compared to
+other species, the O. annularis. complex showed a lower bleaching
+response in 2010, and this could be taken as evidence of adaptation to
+thermal stress after the 2005 thermal event (Smith et al., 2013).
+However, Smith et al. (2013) note that interpreting such patterns
+requires colony-specific monitoring and consideration of spatial
+environmental variation to distinguish true adaptation.
+
+## Objectives and Hypothesis
+
+Coral reefs in the USVI, including MCEs, are facing significant
+degradation from anthropogenic stressors, the main one being increased
+ocean temperatures. While MCEs could potentially be a refuge, the
+resilience and recovery of these deep-water corals are still unclear.
+This study will aim to address the following objectives to fill critical
+knowledge gaps related to coral resilience and recovery, along with the
+potential role of MCEs as climate refugia:
+
+**1. To assess whether bleaching susceptibility differs between shallow
+reef and mesophotic coral populations.**
+
+**H1:** Mesophotic coral populations will exhibit greater bleaching
+susceptibility compared to their shallow reef counterparts when exposed
+to elevated seawater temperatures in combination with light, due to
+their acclimatization to lower light and cooler ocean temperatures.
+
+**2. To assess how the composition of symbiotic algae varies across
+depth and to determine if increased ocean temperatures induce a shift
+from the genus Cladocopium to the more heat-resistant type Durusdinium
+in corals that initially started with the less heat-resistant
+symbionts.**
+
+**H2:** Corals across depth gradients will exhibit differences in
+symbiont composition, with mesophotic corals having more of the genus
+Cladocopium symbionts. Under elevated temperatures, both shallow and
+mesophotic corals will shift toward the more thermally tolerant genus
+Durusdinium.
+
+**\*\*(Used my proposal for this, need to update with changes when I
+start writing my thesis)**
